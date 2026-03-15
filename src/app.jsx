@@ -1,13 +1,13 @@
 import React from "react";
-import MainPage from "./page/MainPage";
-import TaskProvider from "./components/ContextAPI";
+import ContextAPI from "./components/ContextAPI";
+import Form from "./page/Form";
 
-const App = () => {
+function App() {
   return (
-    <TaskProvider>
-      <MainPage />
-    </TaskProvider>
+   <ContextAPI>
+    <Form/>
+   </ContextAPI>
   );
-};
+}
 
 export default App;
